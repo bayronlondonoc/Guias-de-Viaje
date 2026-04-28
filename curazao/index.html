@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guía rápida de Curazao | Raíces Mayorista de Turismo</title>
+  <meta name="description" content="Mini guía móvil de Curazao con mapa, playas, cultura, gastronomía, requisitos de ingreso y tips prácticos para viajeros." />
+  <meta name="theme-color" content="#0f766e" />
+  <style>
+    :root{
+      --bg:#f6f2ea;
+      --ink:#17212b;
+      --muted:#5f6b73;
+      --teal:#0f766e;
+      --teal2:#0d9488;
+      --sand:#f2c078;
+      --coral:#e76f51;
+      --cream:#fffaf1;
+      --card:#ffffff;
+      --line:rgba(23,33,43,.12);
+      --shadow:0 18px 45px rgba(15, 64, 76, .14);
+      --radius:24px;
+      --radius2:18px;
+      --max:1040px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color:var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(242,192,120,.28), transparent 32rem),
+        radial-gradient(circle at 100% 12%, rgba(13,148,136,.15), transparent 24rem),
+        var(--bg);
+      line-height:1.5;
+    }
+    a{color:inherit}
+    img{max-width:100%;display:block}
+    .wrap{max-width:var(--max);margin:auto;padding:0 18px}
+    .hero{
+      position:relative;
+      min-height:92svh;
+      display:grid;
+      place-items:end center;
+      overflow:hidden;
+      isolation:isolate;
+      color:#fff;
+      border-bottom-left-radius:36px;
+      border-bottom-right-radius:36px;
+      box-shadow:var(--shadow);
+      background:#083344;
+    }
+    .hero::before{
+      content:"";
+      position:absolute;inset:0;
+      background:
+        linear-gradient(180deg, rgba(4,24,36,.26), rgba(4,24,36,.32) 36%, rgba(4,24,36,.86) 100%),
+        url("https://images.ctfassets.net/m868ks80jg7q/3DWMFSJtcBqn3PtDIrmESX/fb3cc951c7abd112cbe26ed4f4663483/catch-beaches2.jpg?fit=fill&fm=webp&h=900&q=80&w=992") center/cover no-repeat;
+      z-index:-2;
+      transform:scale(1.02);
+    }
+    .hero::after{
+      content:"";
+      position:absolute;inset:auto -15% -10% -15%;
+      height:240px;
+      background:linear-gradient(180deg, transparent, var(--bg));
+      z-index:-1;
+    }
+    .hero-content{
+      width:min(var(--max),100%);
+      padding:92px 18px 116px;
+    }
+    .brand{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:9px 13px;
+      border:1px solid rgba(255,255,255,.28);
+      background:rgba(255,255,255,.14);
+      border-radius:999px;
+      backdrop-filter: blur(12px);
+      font-size:13px;
+      font-weight:700;
+      letter-spacing:.2px;
+    }
+    .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--sand);box-shadow:0 0 0 5px rgba(242,192,120,.18)}
+    h1{
+      margin:18px 0 10px;
+      max-width:760px;
+      font-size:clamp(38px, 9vw, 86px);
+      line-height:.92;
+      letter-spacing:-.06em;
+    }
+    .lead{
+      max-width:720px;
+      font-size:clamp(16px, 3.6vw, 22px);
+      color:rgba(255,255,255,.88);
+      margin:0 0 22px;
+    }
+    .hero-actions, .actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      align-items:center;
+      margin-top:20px;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:9px;
+      min-height:48px;
+      padding:13px 16px;
+      border-radius:999px;
+      text-decoration:none;
+      font-weight:800;
+      font-size:14px;
+      border:1px solid transparent;
+      transition:.2s ease;
+      cursor:pointer;
+      white-space:nowrap;
+      box-shadow:0 10px 24px rgba(0,0,0,.08);
+    }
+    .btn.primary{background:var(--sand);color:#2b1900}
+    .btn.dark{background:#102f3b;color:#fff}
+    .btn.light{background:rgba(255,255,255,.92);color:#12313c}
+    .btn.outline{background:transparent;border-color:rgba(255,255,255,.42);color:#fff;box-shadow:none}
+    .btn.ghost{background:#fff;color:var(--teal);border-color:var(--line)}
+    .btn:hover{transform:translateY(-2px)}
+    .nav{
+      position:sticky;
+      top:0;
+      z-index:10;
+      padding:10px 0;
+      margin-top:-1px;
+      backdrop-filter: blur(16px);
+      background:rgba(246,242,234,.82);
+      border-bottom:1px solid var(--line);
+    }
+    .nav-scroll{
+      display:flex;
+      gap:8px;
+      overflow:auto;
+      -webkit-overflow-scrolling:touch;
+      padding:0 18px;
+      max-width:var(--max);
+      margin:auto;
+    }
+    .nav a{
+      flex:0 0 auto;
+      text-decoration:none;
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:999px;
+      padding:10px 13px;
+      font-size:13px;
+      font-weight:800;
+      color:#27414b;
+    }
+    section{padding:44px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px}
+    .eyebrow{
+      margin:0 0 6px;
+      text-transform:uppercase;
+      letter-spacing:.12em;
+      font-weight:900;
+      color:var(--teal);
+      font-size:12px;
+    }
+    h2{
+      margin:0;
+      font-size:clamp(26px, 6vw, 44px);
+      line-height:1;
+      letter-spacing:-.045em;
+    }
+    .sub{margin:8px 0 0;color:var(--muted);max-width:760px}
+    .grid{display:grid;gap:14px}
+    .grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+    .card.padded{padding:18px}
+    .card h3{font-size:20px;line-height:1.08;margin:0 0 8px;letter-spacing:-.025em}
+    .card p{margin:0;color:var(--muted)}
+    .card-img{height:180px;object-fit:cover;width:100%}
+    .tagrow{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+    .tag{
+      display:inline-flex;
+      border-radius:999px;
+      padding:6px 9px;
+      background:rgba(15,118,110,.08);
+      color:#0b5e59;
+      font-size:12px;
+      font-weight:900;
+    }
+    .quick{
+      display:grid;
+      grid-template-columns:repeat(4,minmax(0,1fr));
+      gap:12px;
+      margin-top:-38px;
+      position:relative;
+      z-index:2;
+    }
+    .quick .tile{
+      background:rgba(255,255,255,.94);
+      border:1px solid rgba(255,255,255,.52);
+      border-radius:22px;
+      padding:16px;
+      box-shadow:var(--shadow);
+      backdrop-filter:blur(10px);
+      min-height:130px;
+    }
+    .tile .icon{font-size:26px;margin-bottom:10px}
+    .tile strong{display:block;font-size:16px;line-height:1.1}
+    .tile span{display:block;color:var(--muted);font-size:13px;margin-top:6px}
+    .alert{
+      display:grid;
+      grid-template-columns:auto 1fr;
+      gap:12px;
+      align-items:start;
+      background:#102f3b;
+      color:#fff;
+      padding:18px;
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+    }
+    .alert p{margin:0;color:rgba(255,255,255,.82)}
+    .alert strong{color:#fff}
+    .filters{
+      display:flex;
+      gap:8px;
+      overflow:auto;
+      padding-bottom:8px;
+      margin:8px 0 18px;
+    }
+    .chip{
+      flex:0 0 auto;
+      border:1px solid var(--line);
+      background:#fff;
+      color:#27414b;
+      border-radius:999px;
+      padding:10px 13px;
+      font-weight:900;
+      cursor:pointer;
+    }
+    .chip.active{background:var(--teal);color:#fff;border-color:var(--teal)}
+    .search{
+      width:100%;
+      border:1px solid var(--line);
+      border-radius:999px;
+      background:#fff;
+      min-height:48px;
+      padding:0 16px;
+      font:inherit;
+      outline:none;
+      box-shadow:0 8px 22px rgba(0,0,0,.04);
+    }
+    .places{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .place-card{display:flex;flex-direction:column;min-height:100%}
+    .place-body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+    .place-body .mini{font-size:13px;color:var(--muted)}
+    .place-actions{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
+    .smallbtn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding:9px 11px;
+      border-radius:999px;
+      background:#eef8f7;
+      color:#0b5e59;
+      text-decoration:none;
+      font-size:12px;
+      font-weight:900;
+      border:1px solid rgba(15,118,110,.18);
+    }
+    .timeline{display:grid;gap:12px}
+    .day{
+      display:grid;
+      grid-template-columns:68px 1fr;
+      gap:12px;
+      align-items:start;
+      padding:16px;
+      border:1px solid var(--line);
+      background:#fff;
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+    }
+    .day-num{
+      width:58px;height:58px;border-radius:18px;
+      display:grid;place-items:center;
+      background:linear-gradient(135deg,var(--teal),var(--teal2));
+      color:#fff;
+      font-weight:1000;
+      font-size:20px;
+    }
+    .day h3{margin:0 0 4px;font-size:18px}
+    .day p{margin:0;color:var(--muted)}
+    .accordion{display:grid;gap:10px}
+    details{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:14px 16px;
+      box-shadow:0 10px 26px rgba(0,0,0,.05);
+    }
+    summary{font-weight:900;cursor:pointer}
+    details p, details li{color:var(--muted)}
+    details ul{padding-left:20px;margin-bottom:0}
+    .split{
+      display:grid;
+      grid-template-columns:1.1fr .9fr;
+      gap:14px;
+      align-items:stretch;
+    }
+    .mapbox{
+      min-height:420px;
+      background:
+        linear-gradient(135deg, rgba(15,118,110,.92), rgba(231,111,81,.86)),
+        url("https://images.ctfassets.net/m868ks80jg7q/6gaTPqYaLk2tzhvvpcQ87F/ef2b2e341be662e8597d2413c1df4f52/curacao-city.jpg?fit=fill&fm=webp&h=415&q=75&w=600") center/cover;
+      color:#fff;
+      padding:24px;
+      display:flex;
+      flex-direction:column;
+      justify-content:flex-end;
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+    .mapbox h2{max-width:520px}
+    .mapbox p{color:rgba(255,255,255,.86);max-width:620px}
+    .footer{
+      padding:36px 0 92px;
+      color:#456;
+      font-size:13px;
+    }
+    .bottom-bar{
+      position:fixed;
+      left:0;right:0;bottom:0;
+      z-index:20;
+      background:rgba(255,250,241,.93);
+      backdrop-filter:blur(14px);
+      border-top:1px solid var(--line);
+      padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+    }
+    .bottom-inner{
+      display:grid;
+      grid-template-columns:1fr 1fr 1fr;
+      gap:8px;
+      max-width:560px;margin:auto;
+    }
+    .bottom-inner a{
+      min-height:46px;
+      display:flex;align-items:center;justify-content:center;gap:6px;
+      border-radius:999px;
+      text-decoration:none;
+      font-size:12px;
+      font-weight:1000;
+      background:#fff;
+      border:1px solid var(--line);
+      color:#1e3a42;
+    }
+    .bottom-inner a:first-child{background:var(--teal);color:#fff;border-color:var(--teal)}
+    .hidden{display:none!important}
+    @media (max-width:900px){
+      .quick{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:-46px}
+      .grid.three,.places{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .split{grid-template-columns:1fr}
+    }
+    @media (max-width:640px){
+      .hero{min-height:90svh;border-bottom-left-radius:28px;border-bottom-right-radius:28px}
+      .hero-content{padding-bottom:112px}
+      .lead{font-size:16px}
+      .hero-actions .btn{width:100%}
+      .quick{grid-template-columns:1fr}
+      .grid.two,.grid.three,.places{grid-template-columns:1fr}
+      .section-head{display:block}
+      section{padding:36px 0}
+      .day{grid-template-columns:52px 1fr}
+      .day-num{width:48px;height:48px;border-radius:16px;font-size:18px}
+      .card-img{height:205px}
+    }
+  </style>
+</head>
+<body>
+  <header class="hero" id="inicio">
+    <div class="hero-content">
+      <span class="brand"><span class="dot"></span> Raíces Mayorista de Turismo</span>
+      <h1>Guía rápida de Curazao</h1>
+      <p class="lead">Un resumen práctico para que abras el mapa, elijas playas, organices tus días y tengas a la mano los requisitos básicos antes de viajar.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="https://maps.app.goo.gl/weAP9XARViQpAXU76?g_st=i" target="_blank" rel="noopener">🗺️ Abrir mapa principal</a>
+        <a class="btn light" href="#lugares">Ver recomendados</a>
+        <a class="btn outline" href="#antes">Antes de viajar</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav" aria-label="Navegación rápida">
+    <div class="nav-scroll">
+      <a href="#mapa">Mapa</a>
+      <a href="#lugares">Lugares</a>
+      <a href="#itinerario">Itinerario</a>
+      <a href="#antes">Requisitos</a>
+      <a href="#transporte">Transporte</a>
+      <a href="#tips">Tips</a>
+    </div>
+  </nav>
+
+  <main>
+    <div class="wrap">
+      <div class="quick" aria-label="Accesos rápidos">
+        <a class="tile" href="https://maps.app.goo.gl/weAP9XARViQpAXU76?g_st=i" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">
+          <div class="icon">🗺️</div>
+          <strong>Mapa completo</strong>
+          <span>Abre la lista principal en Google Maps.</span>
+        </a>
+        <a class="tile" href="https://dicardcuracao.com/" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">
+          <div class="icon">🛂</div>
+          <strong>DI Card</strong>
+          <span>Formulario digital de inmigración.</span>
+        </a>
+        <a class="tile" href="#itinerario" style="text-decoration:none;color:inherit">
+          <div class="icon">🌴</div>
+          <strong>Plan sugerido</strong>
+          <span>Ideas para 3, 4 o 5 días.</span>
+        </a>
+        <a class="tile" href="#transporte" style="text-decoration:none;color:inherit">
+          <div class="icon">🚗</div>
+          <strong>Movilidad</strong>
+          <span>Carro, taxis y tiempos de traslado.</span>
+        </a>
+      </div>
+    </div>
+
+    <section id="mapa">
+      <div class="wrap">
+        <div class="mapbox">
+          <p class="eyebrow" style="color:#ffe7b3">Mapa recomendado</p>
+          <h2>Todo en un solo clic</h2>
+          <p>Guarda o abre el mapa principal antes de salir del hotel. Allí tendrás los lugares recomendados para ubicarte rápido durante el viaje.</p>
+          <div class="actions">
+            <a class="btn primary" href="https://maps.app.goo.gl/weAP9XARViQpAXU76?g_st=i" target="_blank" rel="noopener">Abrir en Google Maps</a>
+            <a class="btn outline" href="#lugares">Ver por categorías</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lugares">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Explora por interés</p>
+            <h2>Lugares recomendados</h2>
+            <p class="sub">Filtra por tipo de plan o busca un nombre específico. Cada tarjeta abre directamente Google Maps.</p>
+          </div>
+        </div>
+        <input class="search" id="search" placeholder="Buscar: playa, snorkel, cultura, comida..." aria-label="Buscar lugares" />
+        <div class="filters" id="filters">
+          <button class="chip active" data-filter="todos">Todos</button>
+          <button class="chip" data-filter="playa">Playas</button>
+          <button class="chip" data-filter="snorkel">Snorkel</button>
+          <button class="chip" data-filter="cultura">Cultura</button>
+          <button class="chip" data-filter="gastronomia">Gastronomía</button>
+          <button class="chip" data-filter="noche">Noche</button>
+          <button class="chip" data-filter="naturaleza">Naturaleza</button>
+        </div>
+        <div class="grid places" id="places"></div>
+      </div>
+    </section>
+
+    <section id="itinerario">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Plan práctico</p>
+            <h2>Itinerario sugerido</h2>
+            <p class="sub">Úsalo como guía flexible. Lo ideal es confirmar horarios, reservas y condiciones climáticas antes de cada salida.</p>
+          </div>
+        </div>
+        <div class="timeline">
+          <article class="day">
+            <div class="day-num">1</div>
+            <div>
+              <h3>Willemstad + cultura + cena</h3>
+              <p>Recorre Punda, Otrobanda, Handelskade y el puente Queen Emma. En la tarde puedes visitar Landhuis Chobolobo y cerrar con cena en Pietermaai.</p>
+            </div>
+          </article>
+          <article class="day">
+            <div class="day-num">2</div>
+            <div>
+              <h3>Playas del oeste</h3>
+              <p>Dedica el día a Kenepa Grandi, Kenepa Chiki, Playa Lagun, Playa Kalki o Cas Abao. Lleva agua, bloqueador, efectivo y equipo de snorkel si tienes.</p>
+            </div>
+          </article>
+          <article class="day">
+            <div class="day-num">3</div>
+            <div>
+              <h3>Klein Curaçao</h3>
+              <p>Plan de día completo en barco hacia una isla de arena blanca y aguas cristalinas. Reserva con operador autorizado y confirma qué incluye: bebidas, almuerzo, snorkel y horarios.</p>
+            </div>
+          </article>
+          <article class="day">
+            <div class="day-num">4</div>
+            <div>
+              <h3>Mambo, Jan Thiel o Shete Boka</h3>
+              <p>Si buscas playa con ambiente, elige Mambo o Jan Thiel. Si prefieres naturaleza y paisajes fuertes, visita el Parque Nacional Shete Boka.</p>
+            </div>
+          </article>
+          <article class="day">
+            <div class="day-num">5</div>
+            <div>
+              <h3>Día libre con sabor local</h3>
+              <p>Visita Marshe Bieu para probar comida local, compra recuerdos en Punda o repite la playa que más te gustó antes del regreso.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="antes">
+      <div class="wrap">
+        <div class="alert">
+          <div style="font-size:26px">⚠️</div>
+          <p><strong>Importante:</strong> los requisitos migratorios pueden cambiar. Antes del viaje, valida siempre la información oficial y completa la Tarjeta Digital de Inmigración.</p>
+        </div>
+
+        <div class="section-head" style="margin-top:24px">
+          <div>
+            <p class="eyebrow">Antes de viajar</p>
+            <h2>Checklist rápido</h2>
+            <p class="sub">Ten esto listo antes de salir hacia el aeropuerto.</p>
+          </div>
+        </div>
+        <div class="accordion">
+          <details open>
+            <summary>Documentos de ingreso</summary>
+            <ul>
+              <li>Pasaporte válido durante toda la estadía.</li>
+              <li>Tiquete de regreso o prueba de salida del destino.</li>
+              <li>Reserva de hotel o prueba del motivo de la estadía.</li>
+              <li>Tarjeta Digital de Inmigración completada antes del viaje.</li>
+              <li>Visa si aplica según nacionalidad.</li>
+            </ul>
+          </details>
+          <details>
+            <summary>Dinero y soporte de viaje</summary>
+            <ul>
+              <li>Lleva tarjeta y algo de efectivo para playas, parqueaderos, propinas o consumos pequeños.</li>
+              <li>Se recomienda asistencia médica o seguro de viaje con cobertura internacional.</li>
+              <li>Guarda copia digital de pasaporte, reserva hotelera, vuelos y asistencia médica.</li>
+            </ul>
+          </details>
+          <details>
+            <summary>Salud y fiebre amarilla</summary>
+            <ul>
+              <li>Verifica si por tu país de origen o tránsito necesitas certificado de fiebre amarilla.</li>
+              <li>Si aplica, la vacuna debe estar vigente antes del viaje según las indicaciones oficiales.</li>
+            </ul>
+          </details>
+        </div>
+        <div class="actions">
+          <a class="btn dark" href="https://dicardcuracao.com/" target="_blank" rel="noopener">Completar DI Card</a>
+          <a class="btn ghost" href="https://www.curacao.com/es/article/travel-updates" target="_blank" rel="noopener">Ver requisitos oficiales</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="transporte">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Cómo moverse</p>
+            <h2>Movilidad en Curazao</h2>
+            <p class="sub">Curazao se disfruta mejor con buena planeación de traslados, especialmente si quieres conocer varias playas.</p>
+          </div>
+        </div>
+        <div class="grid three">
+          <article class="card padded">
+            <h3>🚗 Alquilar carro</h3>
+            <p>Recomendado si quieres explorar la isla con libertad. Muchos puntos de interés quedan a 30–45 minutos o menos en auto, dependiendo del punto de partida y el tráfico.</p>
+          </article>
+          <article class="card padded">
+            <h3>🚕 Aeropuerto</h3>
+            <p>Consulta si tu hotel ofrece traslado. También puedes tomar taxi desde el aeropuerto; el bus puede ser incómodo si llevas mucho equipaje.</p>
+          </article>
+          <article class="card padded">
+            <h3>📲 Apps de transporte</h3>
+            <p>No cuentes con Uber o Lyft. Coordina taxis, traslados o renta de vehículo con anticipación.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tips">
+      <div class="wrap">
+        <div class="split">
+          <article class="card padded">
+            <p class="eyebrow">Tips útiles</p>
+            <h2>Para disfrutar mejor</h2>
+            <div class="accordion" style="margin-top:14px">
+              <details open>
+                <summary>Para playas</summary>
+                <p>Lleva bloqueador, agua, sandalias, toalla, efectivo y bolsa para ropa mojada. En algunas playas los servicios pueden ser limitados.</p>
+              </details>
+              <details>
+                <summary>Para snorkel</summary>
+                <p>Respeta el arrecife, evita tocar corales o fauna marina y usa protector solar amigable con el ecosistema cuando sea posible.</p>
+              </details>
+              <details>
+                <summary>Para reservas</summary>
+                <p>Los planes como Klein Curaçao, cenas especiales, experiencias de chef, tours en velero o buggy conviene reservarlos con anticipación.</p>
+              </details>
+            </div>
+          </article>
+          <article class="card" style="overflow:hidden">
+            <img class="card-img" style="height:100%" src="https://images.ctfassets.net/m868ks80jg7q/7MyoM1OGL1rMre2QLrmaet/d97e6624590e0ab9f41a99e01b860ad8/catch-food-drink.jpg?fit=fill&fm=webp&h=900&q=80&w=992" alt="Cena frente al mar en Curazao" />
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <strong>Raíces Mayorista de Turismo</strong><br />
+      Guía práctica para viajeros. Información basada en recomendaciones generales del destino, Curacao.com y mapa personalizado. Valida siempre horarios, precios, condiciones y requisitos oficiales antes de viajar.
+    </div>
+  </footer>
+
+  <div class="bottom-bar" aria-label="Acciones rápidas">
+    <div class="bottom-inner">
+      <a href="https://maps.app.goo.gl/weAP9XARViQpAXU76?g_st=i" target="_blank" rel="noopener">🗺️ Mapa</a>
+      <a href="https://dicardcuracao.com/" target="_blank" rel="noopener">🛂 DI Card</a>
+      <a href="#inicio">⬆️ Inicio</a>
+    </div>
+  </div>
+
+  <script>
+    const places = [
+      {
+        name:"Playa Kenepa Grandi",
+        cat:["playa","snorkel"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/3WyUaoiHJqZrbfQwXjtBnc/58e0a15e8a7edd173bdb659baa6f03e7/knip.jpg?fit=fill&fm=webp&h=415&q=75&w=600",
+        text:"Una de las playas más fotogénicas del oeste: arena blanca, agua turquesa y buen punto para nadar.",
+        tags:["Playa","Fotos","Oeste"],
+        query:"Playa Kenepa Grandi Curacao"
+      },
+      {
+        name:"Klein Curaçao",
+        cat:["playa","snorkel","naturaleza"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/2zJKBiZyXvyg1FCktanuHd/4cc3ffc70a80edbad954d866c30c7ef0/KLEIN_cURACAO_2.jpg?fit=fill&fm=webp&h=415&q=75&w=600",
+        text:"Excursión de día completo en barco hacia una isla de arena blanca, aguas claras y ambiente de desconexión.",
+        tags:["Full day","Barco","Snorkel"],
+        query:"Klein Curacao"
+      },
+      {
+        name:"Mambo Beach",
+        cat:["playa","noche","gastronomia"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/6gaTPqYaLk2tzhvvpcQ87F/ef2b2e341be662e8597d2413c1df4f52/curacao-city.jpg?fit=fill&fm=webp&h=415&q=75&w=600",
+        text:"Zona de playa con restaurantes, beach clubs, tiendas y ambiente para pasar la tarde o la noche.",
+        tags:["Beach club","Ambiente","Compras"],
+        query:"Mambo Beach Curacao"
+      },
+      {
+        name:"Jan Thiel Beach",
+        cat:["playa","gastronomia","noche"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/3DWMFSJtcBqn3PtDIrmESX/fb3cc951c7abd112cbe26ed4f4663483/catch-beaches2.jpg?fit=fill&fm=webp&h=900&q=80&w=992",
+        text:"Buena opción para playa con servicios, restaurantes y ambiente activo.",
+        tags:["Playa","Restaurantes","Ambiente"],
+        query:"Jan Thiel Beach Curacao"
+      },
+      {
+        name:"Playa Lagun",
+        cat:["playa","snorkel","naturaleza"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/3WyUaoiHJqZrbfQwXjtBnc/58e0a15e8a7edd173bdb659baa6f03e7/knip.jpg?fit=fill&fm=webp&h=415&q=75&w=600",
+        text:"Pequeña bahía muy valorada para snorkel y para disfrutar un plan más tranquilo.",
+        tags:["Snorkel","Bahía","Tranquila"],
+        query:"Playa Lagun Curacao"
+      },
+      {
+        name:"Playa Porto Mari",
+        cat:["playa","snorkel"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/3DWMFSJtcBqn3PtDIrmESX/fb3cc951c7abd112cbe26ed4f4663483/catch-beaches2.jpg?fit=fill&fm=webp&h=900&q=80&w=992",
+        text:"Playa de arena, aguas claras y buena opción para nadar, descansar y hacer snorkel.",
+        tags:["Playa","Snorkel","Relax"],
+        query:"Playa Porto Mari Curacao"
+      },
+      {
+        name:"Tugboat Beach",
+        cat:["snorkel","playa"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/2zJKBiZyXvyg1FCktanuHd/4cc3ffc70a80edbad954d866c30c7ef0/KLEIN_cURACAO_2.jpg?fit=fill&fm=webp&h=415&q=75&w=600",
+        text:"Punto conocido para snorkel, especialmente por sus paisajes submarinos.",
+        tags:["Snorkel","Aventura","Mar"],
+        query:"Tugboat Beach Curacao"
+      },
+      {
+        name:"Willemstad / Handelskade",
+        cat:["cultura","gastronomia"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/6gaTPqYaLk2tzhvvpcQ87F/ef2b2e341be662e8597d2413c1df4f52/curacao-city.jpg?fit=fill&fm=webp&h=415&q=75&w=600",
+        text:"El clásico de Curazao: fachadas de colores, caminata urbana, fotos y cafés frente al agua.",
+        tags:["Ciudad","Fotos","Cultura"],
+        query:"Handelskade Willemstad Curacao"
+      },
+      {
+        name:"Puente Queen Emma",
+        cat:["cultura"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/6gaTPqYaLk2tzhvvpcQ87F/ef2b2e341be662e8597d2413c1df4f52/curacao-city.jpg?fit=fill&fm=webp&h=415&q=75&w=600",
+        text:"Puente flotante icónico para caminar entre Punda y Otrobanda.",
+        tags:["Icono","Caminata","Fotos"],
+        query:"Queen Emma Bridge Curacao"
+      },
+      {
+        name:"Pietermaai District",
+        cat:["cultura","gastronomia","noche"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/7MyoM1OGL1rMre2QLrmaet/d97e6624590e0ab9f41a99e01b860ad8/catch-food-drink.jpg?fit=fill&fm=webp&h=900&q=80&w=992",
+        text:"Zona con restaurantes, bares, arquitectura colorida y buen ambiente para la noche.",
+        tags:["Cena","Bares","Cultura"],
+        query:"Pietermaai District Curacao"
+      },
+      {
+        name:"Landhuis Chobolobo",
+        cat:["cultura","gastronomia"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/7MyoM1OGL1rMre2QLrmaet/d97e6624590e0ab9f41a99e01b860ad8/catch-food-drink.jpg?fit=fill&fm=webp&h=900&q=80&w=992",
+        text:"Casa histórica asociada al licor de Curazao; buen plan cultural y gastronómico.",
+        tags:["Licor","Historia","Tour"],
+        query:"Landhuis Chobolobo Curacao"
+      },
+      {
+        name:"Parque Nacional Shete Boka",
+        cat:["naturaleza","cultura"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/3WyUaoiHJqZrbfQwXjtBnc/58e0a15e8a7edd173bdb659baa6f03e7/knip.jpg?fit=fill&fm=webp&h=415&q=75&w=600",
+        text:"Paisajes rocosos, fuerza del mar y naturaleza. Ideal para combinar con playas del oeste.",
+        tags:["Naturaleza","Paisaje","Oeste"],
+        query:"Shete Boka National Park Curacao"
+      },
+      {
+        name:"Marshe Bieu / Mercado Viejo",
+        cat:["gastronomia","cultura"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/7MyoM1OGL1rMre2QLrmaet/d97e6624590e0ab9f41a99e01b860ad8/catch-food-drink.jpg?fit=fill&fm=webp&h=900&q=80&w=992",
+        text:"Plan local para probar comida típica y vivir un ambiente más auténtico.",
+        tags:["Local","Comida","Cultura"],
+        query:"Marshe Bieu Curacao"
+      },
+      {
+        name:"Fort Nassau",
+        cat:["gastronomia","cultura"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/7MyoM1OGL1rMre2QLrmaet/d97e6624590e0ab9f41a99e01b860ad8/catch-food-drink.jpg?fit=fill&fm=webp&h=900&q=80&w=992",
+        text:"Restaurante con vista panorámica, recomendado para una cena especial.",
+        tags:["Cena","Vista","Especial"],
+        query:"Fort Nassau Curacao"
+      },
+      {
+        name:"Gouverneur de Rouville",
+        cat:["gastronomia","cultura"],
+        img:"https://images.ctfassets.net/m868ks80jg7q/7MyoM1OGL1rMre2QLrmaet/d97e6624590e0ab9f41a99e01b860ad8/catch-food-drink.jpg?fit=fill&fm=webp&h=900&q=80&w=992",
+        text:"Restaurante popular en Willemstad, buena opción para combinar ciudad y comida.",
+        tags:["Restaurante","Willemstad","Vista"],
+        query:"Gouverneur de Rouville Curacao"
+      }
+    ];
+
+    const placesEl = document.getElementById('places');
+    const searchEl = document.getElementById('search');
+    const chips = [...document.querySelectorAll('.chip')];
+    let currentFilter = 'todos';
+
+    function mapUrl(q){ return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`; }
+
+    function render(){
+      const term = (searchEl.value || '').toLowerCase().trim();
+      const filtered = places.filter(p => {
+        const byCat = currentFilter === 'todos' || p.cat.includes(currentFilter);
+        const haystack = [p.name,p.text,...p.tags,...p.cat].join(' ').toLowerCase();
+        const bySearch = !term || haystack.includes(term);
+        return byCat && bySearch;
+      });
+
+      placesEl.innerHTML = filtered.map(p => `
+        <article class="card place-card">
+          <img class="card-img" src="${p.img}" alt="${p.name}" loading="lazy">
+          <div class="place-body">
+            <h3>${p.name}</h3>
+            <p class="mini">${p.text}</p>
+            <div class="tagrow">${p.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
+            <div class="place-actions">
+              <a class="smallbtn" href="${mapUrl(p.query)}" target="_blank" rel="noopener">Abrir Maps</a>
+              <a class="smallbtn" href="https://www.google.com/search?q=${encodeURIComponent(p.query)}" target="_blank" rel="noopener">Más info</a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      if(!filtered.length){
+        placesEl.innerHTML = `<article class="card padded"><h3>No encontré resultados</h3><p>Prueba con otra palabra o selecciona “Todos”.</p></article>`;
+      }
+    }
+
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        chips.forEach(c=>c.classList.remove('active'));
+        chip.classList.add('active');
+        currentFilter = chip.dataset.filter;
+        render();
+      });
+    });
+    searchEl.addEventListener('input', render);
+    render();
+  </script>
+</body>
+</html>
